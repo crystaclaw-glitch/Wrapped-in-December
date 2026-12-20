@@ -33,7 +33,7 @@ function cd(){const n=new Date(),y=n.getFullYear();if(n.getMonth()==11&&n.getDat
  let s=Math.floor((t-n)/1000);const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);
  return`<div class="cd">${d} hari ${h} jam<br>${m} menit ${s%60} detik<br><small>${l}</small></div>`}
 function open_(k){clearInterval(tm);let h;
- if(k=='nut')h=`<div class="em">💌</div><h2>A letter from Mr. Nutcracker</h2><p>Manuel,</p><p>Ada titipan dari temen buat jagain surat ini. Katanya dia bingung mau kasih hadiah apa, so she made you this tree instead.</p><p>Thanks ya udah jadi temen yang asik diajak ngobrol, ngeladenin random things dan banyak receh nya. Semoga Natal kali ini made you warm and cozy, dan 2027 baik banget buat Manuel.</p><p>Merry Christmas!<br>— your friend</p>`;
+ if(k=='nut')h=`<div class="em">💌</div><h2>A letter from Mr. Nutcracker</h2><p>Manuel,</p><p>Ada titipan dari temen buat jagain surat ini. Katanya dia bingung mau kasih hadiah apa, so she made you this tree instead.</p><p>Thanks ya udah jadi temen yang asik diajak ngobrol, ngeladenin random things dan banyak receh nya. Semoga Natal kali ini made you warm and cozy, dan 2027 baik banget buat Manuel.</p><p>Merry Christmas!<br>— Sissy</p>`;
  else if(k=='clock'){h=`<div class="em">⏰</div><h2>How long left?</h2><div id="cdv">${cd()}</div>`;tm=setInterval(()=>{$('#cdv').innerHTML=cd()},1000)}
  else if(k=='mush')h=`<div class="em">🍄</div><h2>Magic mushroom</h2><p id="doa">${DOA[Math.floor(Math.random()*DOA.length)]}</p><button class="again" onclick="$('#doa').textContent=DOA[Math.floor(Math.random()*DOA.length)]">another wish</button>`;
  else h=`<div class="em">${T[k][0]}</div><h2>${T[k][1]}</h2><p>${T[k][2]}</p>`;
